@@ -1,0 +1,269 @@
+{
+ "id": "w267",
+ "repo": "rinkoteikei",
+ "repository": "https://github.com/boku-kai/rinkoteikei",
+ "title": "臨黄庭経",
+ "writer": "欧陽詢",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1104823",
+   "title": "臨黄庭経・汝南公主墓誌銘并序",
+   "year": 1941,
+   "source": "https://dl.ndl.go.jp/pid/1104823",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1104823/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1104823/images/005.jpg",
+     "thumb": "ndl/1104823/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000005",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      1076,
+      345,
+      2807,
+      1872
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/006.jpg",
+     "thumb": "ndl/1104823/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000006",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      491,
+      123,
+      3603,
+      2111
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/007.jpg",
+     "thumb": "ndl/1104823/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000007",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      953,
+      322,
+      3141,
+      1872
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/008.jpg",
+     "thumb": "ndl/1104823/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000008",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      18,
+      216,
+      3924,
+      2100
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/009.jpg",
+     "thumb": "ndl/1104823/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000009",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      0,
+      228,
+      4094,
+      2088
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/010.jpg",
+     "thumb": "ndl/1104823/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000010",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      228,
+      222,
+      3866,
+      2094
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/011.jpg",
+     "thumb": "ndl/1104823/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000011",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      6,
+      281,
+      3907,
+      2035
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/012.jpg",
+     "thumb": "ndl/1104823/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000012",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      0,
+      287,
+      4094,
+      2029
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/013.jpg",
+     "thumb": "ndl/1104823/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000013",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      94,
+      316,
+      4000,
+      2000
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/014.jpg",
+     "thumb": "ndl/1104823/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000014",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      105,
+      211,
+      3989,
+      2105
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/015.jpg",
+     "thumb": "ndl/1104823/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000015",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      29,
+      251,
+      3872,
+      2059
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/016.jpg",
+     "thumb": "ndl/1104823/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000016",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      29,
+      310,
+      4065,
+      2006
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/017.jpg",
+     "thumb": "ndl/1104823/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000017",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      129,
+      135,
+      3965,
+      2182
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/018.jpg",
+     "thumb": "ndl/1104823/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000018",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      41,
+      175,
+      3924,
+      2141
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/019.jpg",
+     "thumb": "ndl/1104823/thumbs/019.jpg",
+     "frame": 19,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000019",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      47,
+      230,
+      4047,
+      2000
+     ]
+    },
+    {
+     "file": "ndl/1104823/images/020.jpg",
+     "thumb": "ndl/1104823/thumbs/020.jpg",
+     "frame": 20,
+     "original": "https://dl.ndl.go.jp/api/iiif/1104823/R0000020",
+     "width": 4094,
+     "height": 2599,
+     "rect": [
+      614,
+      211,
+      3480,
+      2105
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 465,
+  "books": [
+   {
+    "book": "臨黄庭経 (1941 年の複製)",
+    "year": "1941",
+    "source": "https://dl.ndl.go.jp/pid/1104823",
+    "holder": "国立国会図書館",
+    "count": 465,
+    "scripts": {
+     "楷書": 465
+    }
+   }
+  ]
+ }
+}
